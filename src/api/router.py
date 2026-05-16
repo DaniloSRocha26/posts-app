@@ -1,0 +1,1 @@
+# Definir os endpoints HTTP da aplicação para Users, Posts, Comments e Likes

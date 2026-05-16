@@ -1,0 +1,1 @@
+# Definir os schemas Pydantic para validação de entrada/saída de dados (DTOs) da API

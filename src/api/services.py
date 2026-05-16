@@ -1,0 +1,1 @@
+# Implementar as regras de negócio + integração entre rotas e banco

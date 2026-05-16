@@ -1,0 +1,1 @@
+# Inicializar a aplicação FastAPI + registrar rotas, middlewares e configurações globais da API
