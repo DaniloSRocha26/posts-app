@@ -1,0 +1,1 @@
+# Definir os modelos persistidos no MongoDB baseados nas entidades User, Post, Comment e Like
